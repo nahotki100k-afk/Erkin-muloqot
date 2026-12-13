@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101b30">
+<title>ERKIN VOICE — Shaxsiy nutq va muloqot dasturi</title>
+<style>
+:root{--navy:#101b30;--navy2:#1c304b;--ink:#172338;--muted:#68758a;--bg:#f3f6fb;--line:#e1e7f0;--blue:#315f9e;--green:#16845b;--amber:#a96716;--red:#b34c4c}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+header{background:linear-gradient(125deg,#101b30,#27496f);color:white;padding:28px max(18px,calc((100% - 1050px)/2)) 25px}
+.brand{display:flex;align-items:center;gap:12px}.logo{width:44px;height:44px;border-radius:14px;background:#36577e;display:grid;place-items:center;font-size:22px}
+h1{font-size:24px;margin:0;letter-spacing:.04em}header p{color:#c8d7e9;margin:5px 0 0}.wrap{max-width:1050px;margin:auto;padding:20px 16px 50px}
+nav{display:flex;gap:8px;overflow:auto;margin:0 0 18px;padding:4px 0}nav button{white-space:nowrap;border:1px solid var(--line);background:white;border-radius:12px;padding:10px 14px;color:var(--ink);font-weight:650;cursor:pointer}nav button.active{background:var(--navy);color:white;border-color:var(--navy)}
+.hero{background:white;border:1px solid var(--line);border-radius:18px;padding:20px;margin-bottom:16px}.hero h2{margin:0 0 6px;font-size:22px}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{background:white;border:1px solid var(--line);border-radius:16px;padding:17px;margin-bottom:14px}.card h3{margin:0 0 10px;font-size:17px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.stat{background:#f2f5fa;border-radius:12px;padding:13px}.stat b{display:block;font-size:24px}.stat span{font-size:12px;color:var(--muted)}
+ul{padding-left:20px;margin:8px 0}li{margin:5px 0}.pill{display:inline-block;padding:4px 9px;border-radius:99px;background:#eaf1fa;color:#315f9e;font-size:12px;font-weight:700}
+label{display:block;font-size:13px;font-weight:650;margin:10px 0 5px}input,textarea,select{width:100%;padding:11px 12px;border:1px solid #d5deea;border-radius:10px;background:white;color:var(--ink);font:inherit}textarea{min-height:76px;resize:vertical}
+button.primary,.btn{border:0;border-radius:10px;padding:10px 15px;background:var(--blue);color:white;font-weight:700;cursor:pointer}button.secondary{border:1px solid var(--line);border-radius:10px;padding:9px 13px;background:white;cursor:pointer;color:var(--ink)}
+table{width:100%;border-collapse:collapse;min-width:680px}th,td{padding:10px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{font-size:12px;color:var(--muted);background:#f7f9fc}td input,td textarea{min-width:100px;padding:8px;font-size:13px}td textarea{min-height:55px}
+.table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:12px} .check{width:20px;height:20px;accent-color:var(--green)}
+.progress{height:9px;background:#e7edf5;border-radius:20px;overflow:hidden}.progress i{display:block;height:100%;background:var(--green);width:0}
+.note{background:#fff8e9;border:1px solid #f0dfb8;padding:12px;border-radius:12px;color:#76521f;font-size:13px}
+.hide{display:none}.weeknav{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px}.weeknav input{max-width:180px}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:20px}
+@media(max-width:680px){.grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(3,1fr)}.hero h2{font-size:19px}.wrap{padding:14px 11px 35px}.card{padding:14px}.stat{padding:10px}.stat b{font-size:20px}}
+</style>
+</head>
+<body>
+<header><div class="brand"><div class="logo">〰</div><div><h1>ERKIN VOICE</h1><p>Shaxsiy nutq, psixologiya va muloqot kundaligi</p></div></div></header>
+<main class="wrap">
+<nav id="nav">
+<button class="active" data-tab="home">Bosh sahifa</button><button data-tab="portrait">Yangi obraz</button><button data-tab="practice">Mashqlar</button><button data-tab="week">Haftalik jadval</button><button data-tab="review">Hafta tahlili</button>
+</nav>
+<section id="home" class="panel">
+<div class="hero"><span class="pill">SHAXSIY RIVOJLANISH DASTURI</span><h2>Yangi nutq. Yangi muloqot. O‘zingga xos erkinlik.</h2><p class="muted">Maqsad — duduqlanishni kuch bilan bostirish emas; nutqiy zo‘riqish va qochishni kamaytirish, muloqotda qatnashishni kengaytirish va foydali texnikalarni mashq qilish.</p></div>
+<div class="stats"><div class="stat"><b id="daysStat">0/7</b><span>Qayd kiritilgan kun</span></div><div class="stat"><b id="doneStat">0%</b><span>Mashqlar bajarilishi</span></div><div class="stat"><b id="strainStat">—</b><span>Ko‘p uchragan qiyinchilik</span></div></div>
+<div class="grid" style="margin-top:14px">
+<div class="card"><h3>Bugungi yo‘nalish</h3><p><b>1.</b> Tana va yuzdagi keraksiz taranglikni sezish.</p><p><b>2.</b> Fikrni qisqa mazmuniy bo‘laklarda ifodalash.</p><p><b>3.</b> Haqiqiy muloqotda bitta kichik qadam tashlash.</p><button class="primary" onclick="showTab('week')">Bugungi qaydni kiritish</button></div>
+<div class="card"><h3>Haftalik maqsad</h3><p class="muted">Mukammal ravonlik emas — muntazam mashq, o‘zini kuzatish va muloqotdan qochmaslik.</p><div class="progress"><i id="homeProgress"></i></div><p class="muted" id="progressLabel">Hafta hali boshlanmadi.</p></div>
+</div>
+<div class="note">Maxfiylik: qaydlaringiz ushbu brauzer qurilmasida saqlanadi. Boshqa telefon yoki kompyuterda avtomatik ko‘rinmaydi. Muhim ma’lumotlarni muntazam eksport qilib oling.</div>
+</section>
+<section id="portrait" class="panel hide">
+<div class="hero"><h2>Yangi obraz: ERKIN MEN</h2><p class="muted">Bu boshqa odamga taqlid qilish emas. O‘zingdagi vazminlik, dadillik, qiziquvchanlik va tabiiy ifodani rivojlantirish.</p></div>
+<div class="grid">
+<div class="card"><h3>Obrazning 5 ustuni</h3><ul><li><b>Ichki munosabat:</b> pauza yoki duduqlanish uyat emas; gapirishga haqqim bor.</li><li><b>Diqqat:</b> tovushimni tekshirishdan ko‘ra suhbat mazmuniga qaytaman.</li><li><b>Tana:</b> yelka, jag‘ va yuzni ortiqcha qisib qo‘ymayman.</li><li><b>Nutq:</b> qulay temp, mazmuniy bo‘laklar, zarur bo‘lsa yumshoq boshlash.</li><li><b>Muloqot:</b> savol beraman, tinglayman, fikrimni bildiraman.</li></ul></div>
+<div class="card"><h3>Namuna sifatida oladigan jihatlar</h3><p><b>Otabek Mahkamov:</b> jonli ifoda, erkinlik, suhbatga kirishuvchanlik.</p><p><b>Abdukarim Mirzayev:</b> vazminlik, hikoya qilish, fikrni mazmunli yetkazish.</p><p class="muted">Biz ularning ovozi yoki shaxsiyatini ko‘chirmaymiz. Faqat o‘zingga mos kommunikativ ko‘nikmalarni o‘rganamiz.</p></div>
+</div>
+<div class="card"><h3>Yangi obrazning kundalik qoidalari</h3><ol><li>Gapirishdan oldin mukammal jumla tuzishga majbur emasman.</li><li>Qiyin so‘zni almashtirib qochmayman; imkon qadar unga xotirjam qaytaman.</li><li>Blok bo‘lsa, kuch bilan itarmayman. Zo‘riqishni kamaytirib, fikrimni davom ettiraman.</li><li>Suhbatdoshning mazmuniga e’tibor beraman, o‘zimni doimiy nazorat qilmayman.</li><li>Har kuni bitta real muloqot qadamini bajaraman.</li></ol></div>
+</section>
+<section id="practice" class="panel hide">
+<div class="hero"><h2>Mashqlar kutubxonasi</h2><p class="muted">Har kuni 15–20 daqiqa. Noqulaylikni majburan yengishga urinmang; mashqni yengil darajadan boshlang.</p></div>
+<div class="grid">
+<div class="card"><span class="pill">3 daqiqa</span><h3>1. Ruhiy tayyorgarlik</h3><ul><li>Hozir tanamning qayerida taranglik borligini sez.</li><li>Yelkani, jag‘ni va yuzni zo‘riqtirmasdan bo‘shat.</li><li>Ichingda: “Maqsadim mukammal gapirish emas, fikrimni yetkazish” deb eslat.</li></ul></div>
+<div class="card"><span class="pill">5 daqiqa</span><h3>2. Nutq texnikasi</h3><ul><li>Qulay, tabiiy tempda gapir.</li><li>Fikrni mazmuniy bo‘laklarga ajrat.</li><li>Logoped tavsiya qilgan yumshoq boshlash yoki yengil artikulyatsiyani mashq qil.</li><li>Blokda kuch bilan itarma; taranglikni kamaytir.</li></ul></div>
+<div class="card"><span class="pill">5 daqiqa</span><h3>3. Muloqot shablonlari</h3><p><b>Savol:</b> murojaat → mavzu → aniq savol.</p><p><b>Javob:</b> asosiy javob → sabab → misol.</p><p><b>Fikr:</b> fikrimcha → sababi → misol → xulosa.</p><p><b>Telefon:</b> salom → tanishtirish → qo‘ng‘iroq sababi → savol → yakun.</p></div>
+<div class="card"><span class="pill">5 daqiqa</span><h3>4. Real vaziyat</h3><ul><li>Bir kishiga savol ber.</li><li>Telefon orqali qisqa qo‘ng‘iroq qil.</li><li>Guruhda bitta fikr bildir.</li><li>Yoki 1 daqiqalik ovozli qayd yoz.</li></ul></div>
+</div>
+<div class="card"><h3>Qiyin tovushlar bilan mashq</h3><p class="muted">B, D, T, K, G tovushlari uchun so‘zlarni avval yengil vaziyatda, keyin jumla va tabiiy suhbatda qo‘lla. Portlovchi tovushlarni cho‘zma yoki kuch bilan itarma.</p><p><b>B:</b> bola, bilim, bugun &nbsp; <b>D:</b> dars, daftar, do‘st</p><p><b>T:</b> talaba, telefon, tabiat &nbsp; <b>K:</b> kitob, kerak, kelajak</p><p><b>G:</b> gap, guruh, go‘zal</p><p class="muted">Bu umumiy mashq namunalari. Tovushga xos blokni kamaytirish texnikasini logoped individual tanlashi kerak.</p></div>
+</section>
+<section id="week" class="panel hide">
+<div class="hero"><h2>Haftalik kuzatuv jadvali</h2><p class="muted">Har kuni yangi obrazni amalda sinab ko‘r. “Bajarildi” — o‘zingni majburlab ravon gapirding degani emas; tanlangan xatti-harakatni sinab ko‘rding degani.</p></div>
+<div class="weeknav"><label for="weekDate" style="margin:0">Hafta sanasi:</label><input id="weekDate" type="date"><button class="secondary" onclick="setCurrentWeek()">Joriy hafta</button></div>
+<div class="table-scroll"><table><thead><tr><th>Hafta kuni</th><th>Yangi obrazni sinadim</th><th>Mashq bajarildi</th><th>Qiynalish / fikr</th><th>Qiyinchilik turi</th></tr></thead><tbody id="weekRows"></tbody></table></div>
+<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:13px"><button class="primary" onclick="saveWeek()">Haftani saqlash</button><button class="secondary" onclick="showTab('review')">Hafta tahlilini ko‘rish</button></div>
+<p class="muted" style="font-size:12px">Jadval avtomatik ravishda qurilmangizda saqlanadi. Har bir kun uchun izoh yozishingiz mumkin.</p>
+</section>
+<section id="review" class="panel hide">
+<div class="hero"><h2>Hafta yakuni — tahlil</h2><p class="muted">Hafta davomida yozilgan qaydlar asosida o‘zgarishlarni ko‘rish.</p></div>
+<div class="stats"><div class="stat"><b id="reviewDays">0/7</b><span>Faol qaydlar</span></div><div class="stat"><b id="reviewRate">0%</b><span>Mashqlar bajarilishi</span></div><div class="stat"><b id="reviewPersona">0%</b><span>Obrazni sinash</span></div></div>
+<div class="card" style="margin-top:14px"><h3>Hafta bo‘yicha xulosa</h3><p id="autoSummary" class="muted">Jadvalga kunlik qaydlar kiritilgach, shu yerda haftalik xulosa paydo bo‘ladi.</p><div id="difficultySummary"></div></div>
+<div class="card"><h3>O‘zingning haftalik tahliling</h3><label>Bu hafta nimada qiynaldim?</label><textarea id="weeklyHard" placeholder="Masalan: telefon suhbatida gapni boshlashda taranglik sezdim..."></textarea><label>Qaysi texnika yaxshiroq ishladi?</label><textarea id="weeklyGood" placeholder="Masalan: mazmuniy bo‘laklarga ajratish yordam berdi..."></textarea><label>Keyingi haftadagi asosiy maqsad</label><textarea id="nextGoal" placeholder="Masalan: kuniga bitta telefon suhbatini mashq qilaman..."></textarea><button class="primary" onclick="saveReview()">Tahlilni saqlash</button></div>
+<div style="display:flex;gap:8px;flex-wrap:wrap"><button class="secondary" onclick="exportData()">Ma’lumotlarni yuklab olish</button><button class="secondary" onclick="window.print()">Chop etish / PDF</button></div>
+</section>
+<footer>ERKIN VOICE · Shaxsiy rivojlanish prototipi · Qaydlar ushbu qurilmada saqlanadi</footer>
+</main>
+<script>
+const days=['Dushanba','Seshanba','Chorshanba','Payshanba','Juma','Shanba','Yakshanba'];
+const key='erkinVoiceV1';
+let db=JSON.parse(localStorage.getItem(key)||'{}');
+function mondayISO(d){let x=new Date(d);x.setHours(12,0,0,0);let day=(x.getDay()+6)%7;x.setDate(x.getDate()-day);return x.toISOString().slice(0,10)}
+function dateForWeek(iso,i){let d=new Date(iso+'T12:00:00');d.setDate(d.getDate()+i);return d.toISOString().slice(0,10)}
+function currentKey(){return mondayISO(document.getElementById('weekDate').value||new Date())}
+function weekData(){let k=currentKey();db.weeks=db.weeks||{};db.weeks[k]=db.weeks[k]||{};return db.weeks[k]}
+function persist(){localStorage.setItem(key,JSON.stringify(db))}
+function showTab(id){document.querySelectorAll('.panel').forEach(x=>x.classList.toggle('hide',x.id!==id));document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('active',x.dataset.tab===id));if(id==='week')renderWeek();if(id==='review')renderReview();if(id==='home')renderHome();window.scrollTo({top:0,behavior:'smooth'})}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>showTab(b.dataset.tab));
+function setCurrentWeek(){document.getElementById('weekDate').value=mondayISO(new Date());renderWeek()}
+function renderWeek(){let w=weekData();document.getElementById('weekRows').innerHTML=days.map((day,i)=>{let v=w[i]||{};return `<tr><td><b>${day}</b><br><small>${dateForWeek(currentKey(),i)}</small></td><td><input class="check" aria-label="Obrazni sinadim" type="checkbox" ${v.persona?'checked':''} onchange="editDay(${i},'persona',this.checked)"></td><td><input class="check" aria-label="Mashq bajarildi" type="checkbox" ${v.done?'checked':''} onchange="editDay(${i},'done',this.checked)"></td><td><textarea aria-label="Qiyinchilik yoki fikr" placeholder="Nima qiynaldi?" onchange="editDay(${i},'note',this.value)">${esc(v.note||'')}</textarea></td><td><select aria-label="Qiyinchilik turi" onchange="editDay(${i},'type',this.value)"><option value="">Tanlang</option>${['Nafas','Tovush / artikulyatsiya','Tomoq yoki jag‘ tarangligi','Xavotir','Fikrni jamlash','Telefon / muloqot','Boshqa'].map(t=>`<option ${v.type===t?'selected':''}>${t}</option>`).join('')}</select></td></tr>`}).join('')}
+function editDay(i,k,v){let w=weekData();w[i]=w[i]||{};w[i][k]=v;persist();renderHome()}
+function saveWeek(){persist();renderReview();alert('Haftalik qaydlar saqlandi.')}
+function renderHome(){let w=weekData(),a=Object.values(w),daysN=a.filter(x=>x.note||x.done||x.persona||x.type).length,done=a.filter(x=>x.done).length,rate=Math.round(done/7*100);document.getElementById('daysStat').textContent=daysN+'/7';document.getElementById('doneStat').textContent=rate+'%';let counts={};a.forEach(x=>{if(x.type)counts[x.type]=(counts[x.type]||0)+1});let top=Object.entries(counts).sort((a,b)=>b[1]-a[1])[0];document.getElementById('strainStat').textContent=top?top[0]:'—';document.getElementById('homeProgress').style.width=rate+'%';document.getElementById('progressLabel').textContent=done+' ta mashqdan 7 tasi bajarildi.'}
+function renderReview(){let w=weekData(),a=Object.values(w),done=a.filter(x=>x.done).length,persona=a.filter(x=>x.persona).length,logged=a.filter(x=>x.note||x.done||x.persona||x.type).length;document.getElementById('reviewDays').textContent=logged+'/7';document.getElementById('reviewRate').textContent=Math.round(done/7*100)+'%';document.getElementById('reviewPersona').textContent=Math.round(persona/7*100)+'%';let c={};a.forEach(x=>{if(x.type)c[x.type]=(c[x.type]||0)+1});let top=Object.entries(c).sort((x,y)=>y[1]-x[1])[0];document.getElementById('autoSummary').textContent=`Bu hafta ${logged} kun qayd kiritding. Mashqlar bajarilishi: ${done}/7 (${Math.round(done/7*100)}%). Yangi obrazni sinash: ${persona}/7 (${Math.round(persona/7*100)}%). `+(top?`Eng ko‘p qayd etilgan qiyinchilik: ${top[0]} (${top[1]} kun).`:'Qiyinchilik turini belgilasang, asosiy yo‘nalish aniqlanadi.');document.getElementById('difficultySummary').innerHTML=Object.entries(c).sort((x,y)=>y[1]-x[1]).map(([k,v])=>`<p><b>${esc(k)}</b>: ${v} kun</p>`).join('');let r=db.reviews?.[currentKey()]||{};['weeklyHard','weeklyGood','nextGoal'].forEach(id=>document.getElementById(id).value=r[id]||'')}
+function saveReview(){db.reviews=db.reviews||{};db.reviews[currentKey()]={weeklyHard:weeklyHard.value,weeklyGood:weeklyGood.value,nextGoal:nextGoal.value};persist();alert('Hafta tahlili saqlandi.')}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function exportData(){let blob=new Blob([JSON.stringify(db,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='erkin-voice-kundalik.json';a.click();URL.revokeObjectURL(a.href)}
+document.getElementById('weekDate').value=mondayISO(new Date());renderWeek();renderHome();
+</script>
+</body></html>
